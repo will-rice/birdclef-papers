@@ -6,10 +6,11 @@ Standalone paper discovery and conversion for Papers relevant to the BirdCLEF bi
 
 # Papers
 
-The 30 most recent of 912 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
+The 30 most recent of 913 papers. Every paper is listed in [papers.csv](papers.csv) and converted under [papers/](papers/).
 
 | Published                 | Identifier                         | Title                                                                                                                                                                                                                                                                   | Source           |
 | ------------------------- | ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
+| 2026-11-19T19:54:02+00:00 | arxiv:2611.26757v1                 | [Bird-Call Recognition Across Distance: Acoustic Degradation and BirdNET Performance](papers/arxiv-2611-26757v1--4f739b9c0da5.md)                                                                                                                                       | arxiv            |
 | 2026-11-16T21:09:07+00:00 | arxiv:2611.21895v1                 | [World-Grounded Reinforcement Learning for Pollution-Aware Bird Movement Modeling Using a Multi-Instance DQN Framework](papers/arxiv-2611-21895v1--0b6199d6f116.md)                                                                                                     | arxiv            |
 | 2026-10-30T17:05:52+00:00 | arxiv:2610.42042v1                 | [A richness-sensitive Acoustic Biodiversity Index from species-level detections: classifier benchmarking, false-positive control and validation against standard soundscape indices in an African savanna and an urban zoo](papers/arxiv-2610-42042v1--8dc2ef88d9fb.md) | arxiv            |
 | 2026-10-20T14:41:23+00:00 | arxiv:2610.33068v1                 | [Do bioacoustic foundation models hear through the noise ? SNR and generalization in underwater detection](papers/arxiv-2610-33068v1--e14ab995790e.md)                                                                                                                  | arxiv            |
@@ -39,7 +40,6 @@ The 30 most recent of 912 papers. Every paper is listed in [papers.csv](papers.c
 | 2026-05-20T00:00:00+00:00 | doi:10.3390/app16105113            | [An Adaptive Audiovisual Fusion Method Based on Prediction Confidence for Fine Granularity Bird Species Recognition](papers/doi-10-3390-app16105113--99ade3ce25ba.md)                                                                                                   | semantic_scholar |
 | 2026-05-20T00:00:00+00:00 | arxiv:2605.20853                   | [SEABAD: A Tropical Bird Activity Detection Dataset for Passive Acoustic Monitoring](papers/arxiv-2605-20853--c65234d0e149.md)                                                                                                                                          | arxiv            |
 | 2026-05-01T00:00:00+00:00 | doi:10.1016/j.engappai.2026.114274 | [Multi-grained detail-enhanced and patch-aware network based on bird sound recognition](papers/doi-10-1016-j-engappai-2026-114274--ce5b56236b00.md)                                                                                                                     | semantic_scholar |
-| 2026-05-01T00:00:00+00:00 | doi:10.1016/j.ecolind.2026.114862  | [Predicting the ecological condition of grazed Australian landscapes using satellite-derived indices, patch metrics, and passive acoustic monitoring of birds](papers/doi-10-1016-j-ecolind-2026-114862--463d5927c84b.md)                                               | semantic_scholar |
 
 <!-- papers-index:end -->
 
