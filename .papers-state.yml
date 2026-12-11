@@ -2,5 +2,10 @@ backfill:
   arxiv:
     continuation: null
     covered_from: '1991-08-01T00:00:00Z'
-continuations: {}
+continuations:
+  arxiv:
+    cursor: eyJjb25zdW1lZCI6MCwicGFnZSI6MCwic3RhcnQiOjAsInVwZGF0ZXMiOjF9
+    window_end: '2026-12-11T02:28:14.548042Z'
+    window_start: '2026-12-03T02:28:14.548042Z'
 failures: {}
+fetched_through: {}
