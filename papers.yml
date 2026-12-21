@@ -13,7 +13,7 @@ adapters:
     enabled: true
     secret_env: null
     lookback_days: 8
-    page_size: 200
+    page_size: 10
     max_pages: 10
     max_results: 2000
     backfill_start: 1991-08-01
