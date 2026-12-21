@@ -28,5 +28,8 @@ failures:
   doi:10.1242/bio.062598:
   - error: 'conversion input HTTP 403: https://journals.biologists.com/bio/article/15/6/bio062598/372050/Differential-response-variability-of-black-capped'
     occurred_at: '2026-12-21T21:39:50.870163Z'
+  doi:10.64898/2026.02.04.703899:
+  - error: 'conversion input is not a PDF: https://doi.org/10.64898/2026.02.04.703899'
+    occurred_at: '2026-12-21T21:40:00.983703Z'
 fetched_through:
   arxiv: '2026-12-11T02:28:14.548042Z'
