@@ -3,6 +3,27 @@ backfill:
     continuation: null
     covered_from: '1991-08-01T00:00:00Z'
 continuations: {}
-failures: {}
+failures:
+  doi:10.1016/j.ecoinf.2026.103644:
+  - error: 'conversion has no body text: doi:10.1016/j.ecoinf.2026.103644'
+    occurred_at: '2026-12-21T21:39:17.278532Z'
+  doi:10.1016/j.ecolind.2025.114533:
+  - error: 'conversion has no body text: doi:10.1016/j.ecolind.2025.114533'
+    occurred_at: '2026-12-21T21:39:17.278532Z'
+  doi:10.1016/j.ecolind.2026.114862:
+  - error: 'conversion has no body text: doi:10.1016/j.ecolind.2026.114862'
+    occurred_at: '2026-12-21T21:39:17.278532Z'
+  doi:10.1016/j.engappai.2026.114274:
+  - error: 'conversion has no body text: doi:10.1016/j.engappai.2026.114274'
+    occurred_at: '2026-12-21T21:39:17.278532Z'
+  doi:10.1016/j.foreco.2026.123617:
+  - error: 'conversion has no body text: doi:10.1016/j.foreco.2026.123617'
+    occurred_at: '2026-12-21T21:39:17.278532Z'
+  doi:10.1109/amathe65477.2025.11080926:
+  - error: 'conversion has no body text: doi:10.1109/amathe65477.2025.11080926'
+    occurred_at: '2026-12-21T21:39:17.278532Z'
+  doi:10.1109/yac66630.2025.11149797:
+  - error: 'conversion has no body text: doi:10.1109/yac66630.2025.11149797'
+    occurred_at: '2026-12-21T21:39:17.278532Z'
 fetched_through:
   arxiv: '2026-12-11T02:28:14.548042Z'
