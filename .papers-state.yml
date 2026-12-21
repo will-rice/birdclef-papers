@@ -7,27 +7,43 @@ failures:
   doi:10.1016/j.ecoinf.2026.103644:
   - error: 'conversion has no body text: doi:10.1016/j.ecoinf.2026.103644'
     occurred_at: '2026-12-21T21:39:17.278532Z'
+  - error: 'conversion has no body text: doi:10.1016/j.ecoinf.2026.103644'
+    occurred_at: '2026-12-21T21:40:47.801477Z'
   doi:10.1016/j.ecolind.2025.114533:
   - error: 'conversion has no body text: doi:10.1016/j.ecolind.2025.114533'
     occurred_at: '2026-12-21T21:39:17.278532Z'
+  - error: 'conversion has no body text: doi:10.1016/j.ecolind.2025.114533'
+    occurred_at: '2026-12-21T21:40:47.801477Z'
   doi:10.1016/j.ecolind.2026.114862:
   - error: 'conversion has no body text: doi:10.1016/j.ecolind.2026.114862'
     occurred_at: '2026-12-21T21:39:17.278532Z'
+  - error: 'conversion has no body text: doi:10.1016/j.ecolind.2026.114862'
+    occurred_at: '2026-12-21T21:40:47.801477Z'
   doi:10.1016/j.engappai.2026.114274:
   - error: 'conversion has no body text: doi:10.1016/j.engappai.2026.114274'
     occurred_at: '2026-12-21T21:39:17.278532Z'
+  - error: 'conversion has no body text: doi:10.1016/j.engappai.2026.114274'
+    occurred_at: '2026-12-21T21:40:47.801477Z'
   doi:10.1016/j.foreco.2026.123617:
   - error: 'conversion has no body text: doi:10.1016/j.foreco.2026.123617'
     occurred_at: '2026-12-21T21:39:17.278532Z'
+  - error: 'conversion has no body text: doi:10.1016/j.foreco.2026.123617'
+    occurred_at: '2026-12-21T21:40:47.801477Z'
   doi:10.1109/amathe65477.2025.11080926:
   - error: 'conversion has no body text: doi:10.1109/amathe65477.2025.11080926'
     occurred_at: '2026-12-21T21:39:17.278532Z'
+  - error: 'conversion has no body text: doi:10.1109/amathe65477.2025.11080926'
+    occurred_at: '2026-12-21T21:40:47.801477Z'
   doi:10.1109/yac66630.2025.11149797:
   - error: 'conversion has no body text: doi:10.1109/yac66630.2025.11149797'
     occurred_at: '2026-12-21T21:39:17.278532Z'
+  - error: 'conversion has no body text: doi:10.1109/yac66630.2025.11149797'
+    occurred_at: '2026-12-21T21:40:47.801477Z'
   doi:10.1242/bio.062598:
   - error: 'conversion input HTTP 403: https://journals.biologists.com/bio/article/15/6/bio062598/372050/Differential-response-variability-of-black-capped'
     occurred_at: '2026-12-21T21:39:50.870163Z'
+  - error: 'conversion input HTTP 403: https://journals.biologists.com/bio/article/15/6/bio062598/372050/Differential-response-variability-of-black-capped'
+    occurred_at: '2026-12-21T21:40:47.801477Z'
   doi:10.64898/2026.02.04.703899:
   - error: 'conversion input is not a PDF: https://doi.org/10.64898/2026.02.04.703899'
     occurred_at: '2026-12-21T21:40:00.983703Z'
