@@ -1,0 +1,5 @@
+paper: doi:10.1242/bio.062598
+latest_error: conversion input HTTP 403: https://journals.biologists.com/bio/article/15/6/bio062598/372050/Differential-response-variability-of-black-capped
+attempt: 2026-12-21T21:39:50.870163+00:00 conversion input HTTP 403: https://journals.biologists.com/bio/article/15/6/bio062598/372050/Differential-response-variability-of-black-capped
+attempt: 2026-12-21T21:40:47.801477+00:00 conversion input HTTP 403: https://journals.biologists.com/bio/article/15/6/bio062598/372050/Differential-response-variability-of-black-capped
+attempt: 2026-12-22T02:21:51.279125+00:00 conversion input HTTP 403: https://journals.biologists.com/bio/article/15/6/bio062598/372050/Differential-response-variability-of-black-capped

@@ -1,0 +1,5 @@
+paper: doi:10.1016/j.ecolind.2026.114862
+latest_error: conversion has no body text: doi:10.1016/j.ecolind.2026.114862
+attempt: 2026-12-21T21:39:17.278532+00:00 conversion has no body text: doi:10.1016/j.ecolind.2026.114862
+attempt: 2026-12-21T21:40:47.801477+00:00 conversion has no body text: doi:10.1016/j.ecolind.2026.114862
+attempt: 2026-12-22T02:21:51.279125+00:00 conversion has no body text: doi:10.1016/j.ecolind.2026.114862
