@@ -1,0 +1,5 @@
+paper: doi:10.64898/2026.02.04.703899
+latest_error: conversion input is not a PDF: https://doi.org/10.64898/2026.02.04.703899
+attempt: 2026-12-21T21:40:00.983703+00:00 conversion input is not a PDF: https://doi.org/10.64898/2026.02.04.703899
+attempt: 2026-12-21T21:40:54.574349+00:00 conversion input is not a PDF: https://doi.org/10.64898/2026.02.04.703899
+attempt: 2026-12-24T02:24:40.972184+00:00 conversion input is not a PDF: https://doi.org/10.64898/2026.02.04.703899
